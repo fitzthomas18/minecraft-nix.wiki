@@ -17,7 +17,7 @@ _Example: 256289_
 
 # Feed The Beast
 
-**modpack.ftb.hash**_string_
+**modpack.ftb.hash** _string_
 
 The hash of the modpack. Leave it empty to have nix tell you what to use.
 
